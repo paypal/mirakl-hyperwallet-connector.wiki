@@ -32,10 +32,10 @@ New Environment Variables
 
 Updated Properties in _infrastructure/src/main/resources/infrastructure.properties_
 
-`mail.notifications.recipients       = ${PAYPAL_HYPERWALLET_MAIL_RECIPIENT:recipient1@test.com}`
-`mail.notifications.from             = ${PAYPAL_HYPERWALLET_MAIL_FROM:from@email.com}`
-`spring.rabbitmq.host                = ${PAYPAL_RABBITMQ_HOST:queue}`
-`spring.rabbitmq.port                = ${PAYPAL_RABBITMQ_PORT:5672}`
+`mail.notifications.recipients = ${PAYPAL_HYPERWALLET_MAIL_RECIPIENT:recipient1@test.com}`
+`mail.notifications.from = ${PAYPAL_HYPERWALLET_MAIL_FROM:from@email.com}`
+`spring.rabbitmq.host = ${PAYPAL_RABBITMQ_HOST:queue}`
+`spring.rabbitmq.port = ${PAYPAL_RABBITMQ_PORT:5672}`
 
 ## invoices.properties
 
