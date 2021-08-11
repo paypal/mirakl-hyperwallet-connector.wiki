@@ -11,10 +11,3 @@ To upgrade the connector, the preferred process is to:
 5. Test the connector, if you find any issue, please [create an issue](https://github.com/paypal/mirakl-hyperwallet-connector/issues) on the repository and restore your security copy of your connector.
 
 When the upgrading process requires any manual steps different from just picking up the new version from the repository, a new Upgrading to X.X Version page will be created on our Wiki, and should be followed while making the upgrade. For example, for version 3.2, refer to [_Upgrading to 3.2 Version_ page](https://github.com/paypal/mirakl-hyperwallet-connector/wiki/Upgrading--to-3.2-Version) page and go through all the defined steps.
-
-## Reporting an issue
-* Search Existing issues & pull requests, both open and closed. Determine whether or not a bug report has been dispatched. What is the status of the report? Are there any other bugs to be looked at? If so issue another bug report.
-* When reporting problems involving a server, include the same information for the server side. 
-* Describe your issue properly, write a complete and pleasantly informative bug report.
-
-For further inspiration, read reports that were resolved successfully, http://www.chiark.greenend.org.uk/~sgtatham/bugs.html, http://stackoverflow.com/questions/how-to-ask and http://whathaveyoutried.com/.
