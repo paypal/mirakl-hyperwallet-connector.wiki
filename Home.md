@@ -1,1 +1,4 @@
-Welcome to the mirakl-hyperwallet-connector wiki!
+# Index
+* [Reporting an issue](https://github.com/paypal/mirakl-hyperwallet-connector/wiki/Reporting-an-issue)
+* [Upgrading the connector](https://github.com/paypal/mirakl-hyperwallet-connector/wiki/Upgrading-the-connector)
+     * [Upgrading to 3.2 Version](https://github.com/paypal/mirakl-hyperwallet-connector/wiki/Upgrading--to-3.2-Version)
