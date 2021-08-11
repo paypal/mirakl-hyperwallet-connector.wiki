@@ -32,10 +32,10 @@ New Environment Variables
 
 Updated Properties in _infrastructure/src/main/resources/infrastructure.properties_
 
-`mail.notifications.recipients = ${PAYPAL_HYPERWALLET_MAIL_RECIPIENT:recipient1@test.com}  
-mail.notifications.from        = ${PAYPAL_HYPERWALLET_MAIL_FROM:from@email.com} 
-spring.rabbitmq.host           = ${PAYPAL_RABBITMQ_HOST:queue}  
-spring.rabbitmq.port           = ${PAYPAL_RABBITMQ_PORT:5672}`
+`mail.notifications.recipients  = ${PAYPAL_HYPERWALLET_MAIL_RECIPIENT:recipient1@test.com}`\
+`mail.notifications.from        = ${PAYPAL_HYPERWALLET_MAIL_FROM:from@email.com}`\
+`spring.rabbitmq.host           = ${PAYPAL_RABBITMQ_HOST:queue}`\
+`spring.rabbitmq.port           = ${PAYPAL_RABBITMQ_PORT:5672}`
 
 ## invoices.properties
 
@@ -53,8 +53,8 @@ New Environment Variables
 
 Updated Properties in _invoices/src/main/resources/invoices.properties_
 
-`invoices.operator.commissions.enabled                     = ${PAYPAL_HYPERWALLET_OPERATOR_COMMISSIONS_ENABLED:true}`
-`invoices.operator.creditNotes.enabled                     = ${PAYPAL_HYPERWALLET_OPERATOR_CREDIT_NOTES_ENABLED:true}`
+`invoices.operator.commissions.enabled                     = ${PAYPAL_HYPERWALLET_OPERATOR_COMMISSIONS_ENABLED:true}`\
+`invoices.operator.creditNotes.enabled                     = ${PAYPAL_HYPERWALLET_OPERATOR_CREDIT_NOTES_ENABLED:true}`\
 `invoices.extractinvoices.scheduling.cronexpression        = ${PAYPAL_HYPERWALLET_EXTRACT_INVOICES_CRON_EXPRESSION:1 0 0 1/1 * ? *}`
 
 ## kyc.properties
@@ -97,8 +97,8 @@ New Environment Variables
 
 Updated Properties in _sellers/src/main/resources/sellers.properties_
 
-`sellers.extractsellers.scheduling.cronexpression             = ${PAYPAL_HYPERWALLET_EXTRACT_SELLERS_CRON_EXPRESSION:0 0 0 1/1 * ? *}`
-`sellers.extractprofessionalsellers.scheduling.cronexpression = ${PAYPAL_HYPERWALLET_EXTRACT_PROFESSIONAL_SELLERS_CRON_EXPRESSION:0 0 0 1/1 * ? *}`
+`sellers.extractsellers.scheduling.cronexpression             = ${PAYPAL_HYPERWALLET_EXTRACT_SELLERS_CRON_EXPRESSION:0 0 0 1/1 * ? *}`\
+`sellers.extractprofessionalsellers.scheduling.cronexpression = ${PAYPAL_HYPERWALLET_EXTRACT_PROFESSIONAL_SELLERS_CRON_EXPRESSION:0 0 0 1/1 * ? *}`\
 `sellers.bankaccountextract.scheduling.cronexpression         = ${PAYPAL_HYPERWALLET_BANK_ACCOUNT_EXTRACT_CRON_EXPRESSION:0 30 0 1/1 * ? *}`
 
 ## application.properties
