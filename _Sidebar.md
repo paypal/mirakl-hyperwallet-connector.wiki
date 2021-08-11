@@ -1,2 +1,0 @@
-* [Upgrading the connector](https://github.com/paypal/mirakl-hyperwallet-connector/wiki/Upgrading-the-connector)
-     * [Upgrading to 3.2 Version](https://github.com/paypal/mirakl-hyperwallet-connector/wiki/Upgrading--to-3.2-Version)
