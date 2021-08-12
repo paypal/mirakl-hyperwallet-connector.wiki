@@ -10,4 +10,4 @@ To upgrade the connector, the preferred process is to:
 4. Build and restart the connector.
 5. Test the connector, if you find any issue, please [create an issue](https://github.com/paypal/mirakl-hyperwallet-connector/issues) on the repository and restore your security copy of your connector.
 
-When the upgrading process requires any manual steps different from just picking up the new version from the repository, a new Upgrading to X.X Version page will be created on our Wiki, and should be followed while making the upgrade. For example, for version 3.2, refer to [_Upgrading to 3.2 Version_ page](https://github.com/paypal/mirakl-hyperwallet-connector/wiki/Upgrading--to-3.2-Version) page and go through all the defined steps.
+When the upgrading process requires any manual steps different from just picking up the new version from the repository, a new Upgrading to X.X Version page will be created on our Wiki, and should be followed while making the upgrade. For example, for version 4.0, refer to [_Upgrading to 4.0 Version_ page](https://github.com/paypal/mirakl-hyperwallet-connector/wiki/Upgrading--to-4.0-Version) page and go through all the defined steps.
