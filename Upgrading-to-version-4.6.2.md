@@ -1,6 +1,6 @@
 # Changes to properties
 
-An existing property `PAYPAL_HYPERWALLET_OPERATOR_CREDIT_NOTES_ENABLED`, has changed its default value as a part of the 4.6.1 release. This property controls the processing of operator credit notes upon exporting invoice documents from Mirakl.
+An existing property `PAYPAL_HYPERWALLET_OPERATOR_CREDIT_NOTES_ENABLED`, has changed its default value as a part of the 4.6.2 release. This property controls the processing of operator credit notes upon exporting invoice documents from Mirakl.
 * If set to `true`, operator credit notes will be exported
 * If set to `false`, they won't
 
